@@ -80,6 +80,9 @@ endif()
 set(COURSE_CORE_SOURCES
     src/platform.cpp
     src/grid.cpp
+    src/board.cpp
+    src/history.cpp
+    src/scores.cpp
 )
 
 add_library(course_core STATIC ${COURSE_CORE_SOURCES})

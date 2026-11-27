@@ -11,3 +11,6 @@ function(course_add_test test_name)
 endfunction()
 
 course_add_test(test_grid)
+course_add_test(test_board)
+course_add_test(test_history)
+course_add_test(test_scores)
