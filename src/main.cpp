@@ -40,7 +40,7 @@ static void print_board() {
         std::cout << '\n';
     }
     std::cout << "Score: " << std::setw(6) << score << "  Best: " << std::setw(6)
-              << (score_count > 0 ? scores[0] : 0) << "  Undo: " << std::setw(4) << hist_count
+              << (score_count > 0 ? scores[0] : 0) << "  Undo: " << std::setw(5) << hist_count
               << '\n';
     std::cout << "Arrow/WASD move, U undo, R restart, Q quit";
     std::cout.flush();
